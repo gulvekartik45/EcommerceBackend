@@ -1,0 +1,65 @@
+User :
+
+  _id: ObjectId,
+  username: String,
+  email: String,
+  password: String[Encrypted],
+  profilePic: url,
+  bio: String,
+  followersCount:Number,
+  followingCount: Number,
+  createdAt: Date Format
+
+  Posts:
+
+  id : ObjectId,
+  userId: ObjectId,
+  content: String,
+  media: {
+    type: image,
+    url: image_url
+  },
+  likesCount: Number,
+  commentsCount: Number,
+  createdAt:DateFormat
+
+
+Comments:
+
+  id: ObjectId,
+  postId: ObjectId,
+  userId: ObjectId,
+  comment: String,
+  createdAt: DateFormat
+
+Likes:
+
+  id: ObjectId,
+  postId: ObjectId,
+  userId: ObjectId,
+  likedAt: DateFormat
+
+
+Followers:
+
+  id : ObjectId,
+  followerId: ObjectId,
+  followingId: ObjectId,
+  followedAt: DateFormat
+
+
+Messages:
+
+  id: ObjectId,
+  senderId: ObjectId,
+  receiverId: ObjectId,
+  message: String,
+  isRead:true /false,
+  sentAt:DateFormat
+
+
+
+
+
+
+
